@@ -1,0 +1,144 @@
+body {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #f1e0cc;
+  color: #403430;
+  font-size: 1.1rem;
+}
+
+a {
+  color: #cd4346;
+}
+
+.gray {
+  color: #403430;
+}
+
+.blue-text {
+  color: #436380;
+}
+
+.red-text {
+  color: #cd4346;
+}
+
+.red {
+  border-style: solid;
+  border-color: #cd4346;
+  border-width: 10px;
+}
+
+.blue {
+  border-style: solid;
+  border-color: #436380;
+  border-width: 10px;
+}
+
+h1 {
+  font-size: 4.5rem;
+  color: #2d0e20;
+  -webkit-text-stroke: 2px #cd4346;
+}
+
+.you {
+  font-size: 5rem;
+  color: #cd4346;
+  -webkit-text-stroke: 2px #403430;
+}
+
+h2 {
+  font-size: 3.7rem;
+  color: #2d0e20;
+  -webkit-text-stroke: 2px #cd4346;
+  margin-top: -1rem !important;
+}
+
+.for {
+  font-size: 3.2rem;
+  color: #2d0e20;
+  -webkit-text-stroke: 2px #cd4346;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+.form-control:focus {
+  border-color: #436380;
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.25);
+}
+
+.nav-link:hover,
+button:hover,
+a:hover {
+  color: #436380 !important;
+}
+
+.modal-content {
+  background-color: #f1e0cc;
+}
+
+.modal-body {
+  text-align: start !important;
+}
+
+.navbar .modal-header .form-control {
+  font-size: 1.5rem;
+}
+
+.bg {
+  background-color: #f1e0cc;
+}
+
+.red-underline {
+  border-bottom: 2px solid #cd4346;
+}
+
+.blue-underline {
+  border-bottom: 2px solid #436380;
+}
+
+.small {
+  font-size: 0.9rem;
+}
+
+.huge {
+  font-size: 7rem;
+}
+
+.negative {
+  margin-bottom: -3.5rem;
+}
+
+.border-red {
+  border: 1px solid #cd4346 !important;
+}
+
+.border-red2 {
+  border: 2px solid #cd4346 !important;
+}
+
+.big {
+  font-size: 3.5rem;
+}
+.negative2 {
+  margin-bottom: -1.5rem;
+}
+
+.fs-0 {
+  font-size: 4.5rem;
+}
+
+.red-bg {
+  background-color: #cd4346;
+}
+
+.blue-bg {
+  background-color: #436380;
+}
+
+.negative3 {
+  margin-bottom: -0.3rem;
+}
